@@ -1,0 +1,33 @@
+route_id,route_short_name,route_long_name
+1,1,Ligne 1 - Poisy College Lycee / Parc des Glaisins
+10,10,Ligne 10 - Grand Epagny / Vignieres
+11,11,Ligne 11 - Seynod Polynome / La Salle Pringy
+12,12,Ligne 12 - Piscine Patinoire / Chavanod Stade
+13,13,Ligne 13 - Colmyr / Piscine Patinoire
+14,14,Ligne 14 - Piscine Patinoire / Clinique Argonay
+15,15,Ligne 15 A + B - Annecy / Duingt St Jorioz College
+2,2,Ligne 2 - Seynod Vieugy Periaz / Pringy
+20,20,Ligne 20 - Annecy / Talloires-Montmin Angon
+21,21,Ligne 21 - Meythet Rabelais / Pringy Grande Ferme
+22,22,Ligne 22 - Meythet Rabelais / Poisy Moiry Lovagny
+23,23,Ligne 23 - Balmont Quintal / Capitaine Anjot
+24,24,Ligne 24 - Poisy / Tuilerie
+25,25,Ligne 25 - Epagny Metz-Tessy / Glaisins
+26,26,Ligne 26 - Vignieres / Visitation
+27,27,Ligne 27 - Seynod Piscine / Petite Jeanne
+28,28,Ligne 28 - Altais / Eglise des Bressis
+3,3,Ligne 3 - Chavanod / Novel
+30,30,Ligne 30 - Grandes Vignes / Ponchy
+4,4,Ligne 4 - Seynod Neigeos / Campus
+40,40,Ligne 40 A+B - Entrelacs Cusy / Annecy
+41,41,Ligne 41 - Le Chatelard / Annecy
+42,42,Ligne 42 - Rumilly / Annecy
+5,5,Ligne 5 - Piscine Patinoire / Glaisins
+80,80,Ligne 80 - Groisy / Piscine Patinoire
+81,81,Ligne 81 - Aviernoz / Annecy
+82,82,Ligne 82 - Groisy / Annecy
+G1,G1,Ligne G1 - Annecy / Plateau des Glieres
+G2,G2,Ligne G2 - Evires Filliere / Plateau des Glieres
+S1,S1,Ligne S1 hiver - Vignieres / Semnoz Alpin
+S2,S2,Ligne S2 hiver - Gare Annecy / Semnoz Alpin
+SPE,SPE,Speciale Grand Epagny
