@@ -7,8 +7,10 @@ CREATE TABLE routes (
 );
 
 CREATE TABLE stops (
-    /* A COMPLETER */
-	/* REAL pour le domaine des réels */
+	stop_id TEXT PRIMARY KEY,
+	stop_name TEXT,
+	stop_lat REAL,
+	stop_lon REAL
 );
 
 CREATE TABLE trips (
@@ -19,6 +21,12 @@ CREATE TABLE trips (
 );
 
 CREATE TABLE stop_times (
-    /* A COMPLETER */
-	/* INTEGER pour les entiers */
+	trip_id TEXT,
+	stop_id TEXT,
+	arrival_time TEXT,
+	departure_time TEXT,
+	stop_sequence INTEGER,
+	PRIMARY KEY(trip_id, stop_sequence),
+	FOREIGN KEY(trip_id) REFERENCES trips(trip_id)
+	FOREIGN KEY(stop_id) REFERENCES stops(stop_id)
 );
